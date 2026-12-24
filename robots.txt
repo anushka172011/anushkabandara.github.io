@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anushka172011.github.io/anushkabandara.github.io/sitemap.xml
