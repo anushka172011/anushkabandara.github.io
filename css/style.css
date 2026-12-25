@@ -347,3 +347,7 @@ details[open] summary::before { content: "−"; }
 @media (max-width: 560px) {
   .video-row--lab { grid-template-columns: 1fr; }
 }
+
+/* Text-only Beyond Research card */
+.bcard--text { border-top: 4px solid var(--teal, #13817A); display: flex; }
+.bcard--text .bcard__body { padding-top: 1.4rem; }
