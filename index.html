@@ -616,6 +616,36 @@
           </details>
         </div>
       </article>
+
+      <article class="project reveal" data-cat="inst ai">
+        <a class="project__img lb" href="assets/img/flood_raingauge.jpg" data-caption="Transmitter unit with tipping-bucket rain gauge, B.Sc. final-year project"><img src="assets/img/thumb/flood_raingauge.jpg" alt="Tipping-bucket rain gauge mounted on the transmitter unit" loading="lazy"></a>
+        <div class="project__body">
+          <div class="project__tags"><span class="tag tag--pub">Completed · B.Sc. final-year project</span><span class="tag">2022</span></div>
+          <h3>IoT and Remote Sensing for Early Flood Risk Assessment</h3>
+          <p>An IoT flood early-warning system for the Kelani River basin that measures river level and rainfall, sends readings over radio to a receiver with SMS and buzzer alerts, and forecasts river discharge from rainfall with machine-learning models.</p>
+          <p class="project__key">Ultrasonic water level + tipping-bucket rain gauge · NRF24L01 radio link · ThingSpeak dashboard · SMS alerts · satellite rainfall (CHIRPS) via Google Earth Engine</p>
+          <details>
+            <summary>Project details</summary>
+            <dl class="facts">
+              <dt>Problem</dt><dd>Floods in the densely populated Kelani River basin are still managed largely by hand, and warnings often reach people too late. Most residents have no easy way to see current river levels or rainfall.</dd>
+              <dt>Approach</dt><dd>A transmitter (Arduino Uno, ultrasonic level sensor, calibrated tipping-bucket rain gauge) sends readings over an NRF24L01 2.4 GHz radio link to a receiver (NodeMCU ESP8266, LCD, SIM800C GSM module, buzzer). The receiver uploads data over Wi-Fi to a ThingSpeak dashboard and sends SMS flood alerts. Daily satellite rainfall for 2021 (CHIRPS) was extracted for the basin with a Google Earth Engine script and studied against measured discharge at the Hanwella gauging station.</dd>
+              <dt>Forecasting</dt><dd>Moving-average time-series analysis to find the trend in rainfall and discharge, a feed-forward neural network (two inputs, 11 hidden neurons) to predict discharge from past rainfall and water level, and a comparison of ARIMA and LSTM rainfall–runoff models. Predictions were shown next to live readings on the dashboard.</dd>
+              <dt>My contribution</dt><dd>Individual project: hardware design and build, firmware, rain-gauge calibration, Earth Engine data extraction, forecasting models and report. Supervisor: Dr. Y.A.A. Kumarayapa, Department of Electronics, Wayamba University of Sri Lanka.</dd>
+              <dt>Tools</dt><dd>Arduino Uno, NodeMCU ESP8266, NRF24L01, SIM800C, ultrasonic sensor, tipping-bucket rain gauge, ThingSpeak, Google Earth Engine (JavaScript), MATLAB, Python</dd>
+            </dl>
+            <div class="thumbs">
+              <a class="lb" href="assets/img/flood_block.jpg" data-caption="System block diagram: transmitter, radio link, receiver, server and forecasting model"><img class="contain" src="assets/img/thumb/flood_block.jpg" alt="System block diagram" loading="lazy"></a>
+              <a class="lb" href="assets/img/flood_tx_board.jpg" data-caption="Transmitter electronics: Arduino Uno, radio module and sensors"><img src="assets/img/thumb/flood_tx_board.jpg" alt="Transmitter electronics" loading="lazy"></a>
+              <a class="lb" href="assets/img/flood_receiver.jpg" data-caption="Receiver unit with LCD and antenna"><img src="assets/img/thumb/flood_receiver.jpg" alt="Receiver unit" loading="lazy"></a>
+              <a class="lb" href="assets/img/flood_rx_inside.jpg" data-caption="Inside the receiver: NodeMCU, GSM module and radio"><img src="assets/img/thumb/flood_rx_inside.jpg" alt="Receiver internals" loading="lazy"></a>
+              <a class="lb" href="assets/img/flood_lcd.jpg" data-caption="Receiver display showing water level and rainfall"><img src="assets/img/thumb/flood_lcd.jpg" alt="LCD showing level and rainfall" loading="lazy"></a>
+              <a class="lb" href="assets/img/flood_calibration.jpg" data-caption="Calibrating the tipping-bucket rain gauge with a syringe"><img src="assets/img/thumb/flood_calibration.jpg" alt="Rain gauge calibration" loading="lazy"></a>
+              <a class="lb" href="assets/img/flood_thingspeak.jpg" data-caption="ThingSpeak dashboard: live readings and predicted values"><img class="contain" src="assets/img/thumb/flood_thingspeak.jpg" alt="ThingSpeak dashboard" loading="lazy"></a>
+              <a class="lb" href="assets/img/flood_basin_map.jpg" data-caption="Study area: Kelani Ganga and Kalu Ganga river basins"><img class="contain" src="assets/img/thumb/flood_basin_map.jpg" alt="River basin map" loading="lazy"></a>
+            </div>
+          </details>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -675,7 +705,7 @@
             <span class="timeline__date">Awarded Feb 2023</span>
             <h4>B.Sc. (Special) Degree in Applied Electronics</h4>
             <p class="timeline__org">Faculty of Applied Sciences, Wayamba University of Sri Lanka</p>
-            <ul><li>Second Class (Upper Division) Honours, GPA 3.56/4.00. Convocation 10 Aug 2023.</li><li>Dean's List, Level 2 (2017/18).</li></ul>
+            <ul><li>Second Class (Upper Division) Honours, GPA 3.56/4.00. Convocation 10 Aug 2023.</li><li>Final-year project: IoT-based remote sensing with machine learning for early flood risk assessment (supervisor: Dr. Y.A.A. Kumarayapa).</li><li>Dean's List, Level 2 (2017/18).</li></ul>
           </li>
           <li class="reveal">
             <span class="timeline__date">Oct 2021</span>
@@ -831,8 +861,8 @@
         <div class="bcard__body"><span class="tag tag--academic">University service</span><h3>MARC events and reporting</h3><p>Help run MARC workshops, exhibitions and project reporting as a member of the centre's engineering team. <a href="https://marc.pdn.ac.lk/team.html" target="_blank" rel="noopener">MARC team page</a>.</p></div>
       </article>
       <article class="bcard reveal">
-        <div class="bcard__noimg" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2C8 7 6 10.5 6 14a6 6 0 0 0 12 0c0-3.5-2-7-6-12zm0 18a4 4 0 0 1-4-4h2a2 2 0 0 0 2 2v2z"/></svg></div>
-        <div class="bcard__body"><span class="tag tag--personal">Undergraduate project</span><h3>ML-based flood early warning</h3><p>ARIMA and feed-forward neural-network forecasting with an IoT (ThingSpeak) alert system for the Kelani River basin, using remote-sensing rainfall data.</p></div>
+        <a class="lb" href="assets/img/flood_receiver.jpg" data-caption="Flood early-warning receiver, B.Sc. final-year project"><img src="assets/img/thumb/flood_receiver.jpg" alt="Flood warning receiver" loading="lazy"></a>
+        <div class="bcard__body"><span class="tag tag--personal">Undergraduate project</span><h3>IoT flood early warning</h3><p>B.Sc. final-year project (2022): a radio-linked river-level and rainfall monitor with SMS alerts and machine-learning discharge forecasting for the Kelani River basin. <a href="#projects">See Projects</a>.</p></div>
       </article>
     </div>
   </div>
@@ -849,9 +879,9 @@
       <div class="skill reveal"><h3>Programming</h3><ul><li>Python</li><li>MATLAB</li><li>C / C++ (embedded)</li><li>Arduino</li></ul></div>
       <div class="skill reveal"><h3>AI &amp; Machine Learning</h3><ul><li>TensorFlow</li><li>PyTorch</li><li>Time-series forecasting</li><li>AI for control and estimation</li><li>Physics-guided AI models</li><li>Statistical forecasting (ARIMA)</li></ul></div>
       <div class="skill reveal"><h3>Power &amp; Simulation</h3><ul><li>MATLAB/Simulink</li><li>OpenDSS</li><li>COMSOL Multiphysics</li><li>IEEE Std 738 thermal modelling</li><li>Monte Carlo hosting capacity</li><li>Equivalent-circuit modelling (HPPC)</li></ul></div>
-      <div class="skill reveal"><h3>Hardware &amp; Embedded</h3><ul><li>TI C2000 (TMS320F28379D)</li><li>ESP32</li><li>Raspberry Pi</li><li>Arduino</li><li>LoRa</li><li>PCB design (EasyEDA)</li><li>Boost converters &amp; inverters</li><li>CT energy harvesting</li></ul></div>
+      <div class="skill reveal"><h3>Hardware &amp; Embedded</h3><ul><li>TI C2000 (TMS320F28379D)</li><li>ESP32</li><li>Raspberry Pi</li><li>Arduino</li><li>LoRa</li><li>NRF24L01 / GSM (SIM800)</li><li>PCB design (EasyEDA)</li><li>Boost converters &amp; inverters</li><li>CT energy harvesting</li></ul></div>
       <div class="skill reveal"><h3>Laboratory &amp; Field</h3><ul><li>Oscilloscopes</li><li>Programmable AC/DC loads</li><li>Power &amp; energy meters</li><li>Thermal imaging</li><li>PCB fabrication</li><li>3D-printed enclosures</li><li>Live-feeder sensor deployment</li></ul></div>
-      <div class="skill reveal"><h3>IoT &amp; Cloud</h3><ul><li>Node-RED dashboards</li><li>Firebase</li><li>4G / LoRa telemetry</li><li>Kalman filtering</li><li>Soft-PLC / SCADA design</li></ul></div>
+      <div class="skill reveal"><h3>IoT &amp; Cloud</h3><ul><li>Node-RED dashboards</li><li>ThingSpeak</li><li>Firebase</li><li>Google Earth Engine</li><li>4G / LoRa telemetry</li><li>Kalman filtering</li><li>Soft-PLC / SCADA design</li></ul></div>
       <div class="skill reveal"><h3>Research &amp; Communication</h3><ul><li>Scientific writing</li><li>Experimental validation</li><li>Data analysis</li><li>Conference presentation</li><li>Bilingual teaching (Sinhala/English)</li></ul></div>
     </div>
   </div>
